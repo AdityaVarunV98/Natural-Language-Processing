@@ -2,8 +2,11 @@
 
 Transformer-based emotion classifiers for **English and Spanish** text, built for the NLP course at IIT Hyderabad (Prof. Maunendra Desarkar).
 
-- **Method:** Open-source LLMs fine-tuned with **LoRA** for parameter-efficient training.
-- **Results:** Above the competition baseline in both languages.
-- **Explainability:** **LIME** and **BertViz** to analyze influential words and attention patterns.
+## Methodology
 
-📄 **Report:** [Assignment3_Report.pdf](./[report-file-name].pdf)
+- **Models:** Transformer-based classifiers built on open-source models, **DeBERTa** and **XLM-RoBERTa**.
+- **Training:** Fine-tuned with **LoRA** (low-rank adaptation), which trains only a small set of added parameters, for faster convergence and lower memory use.
+- **Results:** Above the competition baseline in both languages.
+- **Explainability:** **LIME** to find the words that most influence each prediction, and **BertViz** to inspect attention distributions across tokens and layers.
+
+📄 **Report:** [report.pdf](https://github.com/AdityaVarunV98/Natural-Language-Processing/blob/main/Assignment3/report.pdf)
